@@ -6,22 +6,13 @@
  https://develop202.github.io/migu_video/interface.txt # 咪咕IPTV
  https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u   # IPTV 默认源
  https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u   # IPTV IPv4
- https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u   # IPTV IPv6
  https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u # myIPTV IPv4
- https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u # myIPTV IPv6
 
 #纯 IPv4 源：
  https://live.zbds.top/tv/iptv4.txt # 自动扫描直播源 IPTV4
  https://live.zbds.top/tv/iptv4.m3u # M3U 格式直播源（已带台标和EPG）
  https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u	# BurningC4
  https://raw.githubusercontent.com/vamoschuck/TV/main/M3U # 茶客源
-
-#纯 IPv6 源：
- https://live.zbds.top/tv/iptv6.txt # 自动扫描直播源 IPTV6
- https://live.zbds.top/tv/iptv6.m3u # M3U 格式直播源（已带台标和EPG）
- https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u # 范明明直播源
- https://live.fanmingming.cn/tv/m3u/ipv6.m3u # 范明明直播源国内镜像加速地址
- https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u # YueChan 直播源
 
 #部分 IPv4、部分 IPv6 源：
  https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u # Kimentanm源，有部分IPv6
